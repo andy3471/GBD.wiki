@@ -28,7 +28,8 @@ Raspberry Pi Model 3B -- with cross-compilation for `armv6l`. Refer to section [
 * The GBD server executable can be run from any location on the file system. The current GBD release removes the cloud authentication requirement and includes the "cracked" `rtbeats-keys` keys in directory `usr`. These keys must be installed in the following location for the GBD server to work:
 
       $ sudo mkdir -p /usr/local/share/rtbeats
-      $ sudo install -m 644 usr/local/share/rtbeats/rtbeats-keys /usr/local/share/rtbeats/
+      $ cd ./GBD
+      $ sudo install -m 644 ./usr/local/share/rtbeats/rtbeats-keys /usr/local/share/rtbeats/
  
 ### GBD Client (PCM Plugin) Install
 
